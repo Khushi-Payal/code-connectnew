@@ -5,7 +5,7 @@ import { useData } from '../context/DataContext';
 import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import EventCard from '../components/common/EventCard';
-import { SectionHeading, EmptyState, Badge } from '../components/common/UI';
+import { EmptyState, Badge } from '../components/common/UI';
 import { CardSkeleton } from '../components/common/Loader';
 import { cx } from '../utils/helpers';
 

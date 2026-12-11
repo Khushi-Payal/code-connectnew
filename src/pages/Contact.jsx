@@ -14,7 +14,7 @@ import {
   HelpCircle,
   Handshake,
 } from 'lucide-react';
-import { SectionHeading, Badge } from '../components/common/UI';
+import { Badge } from '../components/common/UI';
 import FormField, { Input, Textarea, Select } from '../components/common/FormField';
 import { useToast } from '../context/ToastContext';
 import { ButtonLoader } from '../components/common/Loader';

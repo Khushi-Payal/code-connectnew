@@ -20,7 +20,7 @@ import { useAuth } from '../context/AuthContext';
 import { useToast } from '../context/ToastContext';
 import { categoryMeta, ClubRow } from '../components/common/ClubCard';
 import EventCard from '../components/common/EventCard';
-import { Badge, SectionHeading, EmptyState } from '../components/common/UI';
+import { Badge, EmptyState } from '../components/common/UI';
 import Modal from '../components/common/Modal';
 import FormField, { Textarea } from '../components/common/FormField';
 import ImageWithFallback from '../components/common/ImageWithFallback';

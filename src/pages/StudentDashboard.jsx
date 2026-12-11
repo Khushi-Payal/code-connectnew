@@ -18,7 +18,7 @@ import { useToast } from '../context/ToastContext';
 import { ClubRow } from '../components/common/ClubCard';
 import EventCard from '../components/common/EventCard';
 import AnnouncementCard from '../components/common/AnnouncementCard';
-import { StatCard, Badge, EmptyState, SectionHeading } from '../components/common/UI';
+import { StatCard, Badge, EmptyState } from '../components/common/UI';
 import ImageWithFallback from '../components/common/ImageWithFallback';
 import { PageLoader } from '../components/common/Loader';
 import { timeAgo, formatDate, initials } from '../utils/helpers';

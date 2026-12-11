@@ -3,7 +3,7 @@ import { useSearchParams } from 'react-router-dom';
 import { Search, SlidersHorizontal, X, LayoutGrid, Sparkles } from 'lucide-react';
 import { useData } from '../context/DataContext';
 import ClubCard, { CATEGORY_META, categoryMeta } from '../components/common/ClubCard';
-import { SectionHeading, EmptyState } from '../components/common/UI';
+import { EmptyState } from '../components/common/UI';
 import { CardSkeleton } from '../components/common/Loader';
 import { cx } from '../utils/helpers';
 

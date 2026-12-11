@@ -302,7 +302,7 @@ export default function Home() {
               <span className="absolute right-6 top-5 font-display text-5xl font-extrabold text-slate-100 transition group-hover:text-violet-100 dark:text-slate-800 dark:group-hover:text-violet-950">
                 0{i + 1}
               </span>
-              <span className="relative flex h-13 w-13 h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 via-indigo-600 to-blue-600 text-white shadow-lg shadow-violet-600/30 transition-transform duration-300 group-hover:scale-110">
+              <span className="relative flex h-[3.25rem] w-[3.25rem] items-center justify-center rounded-2xl bg-gradient-to-br from-violet-600 via-indigo-600 to-blue-600 text-white shadow-lg shadow-violet-600/30 transition-transform duration-300 group-hover:scale-110">
                 <Icon size={22} />
               </span>
               <h3 className="relative mt-5 font-display text-lg font-extrabold text-slate-900 dark:text-white">
